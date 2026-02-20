@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Fruit Fantasy</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🍎🍌🍉🍊🍇 ผลไม้วิ่ง -->
+<div class="fruit apple">🍎</div>
+<div class="fruit banana">🍌</div>
+<div class="fruit watermelon">🍉</div>
+<div class="fruit orange">🍊</div>
+<div class="fruit grape">🍇</div>
+
+<div class="card">
+    <h1>✨ Fruit Fantasy ✨</h1>
+
+    <label>เลือกผลไม้</label><br>
+    <select id="fruit_selector">
+        <option value="apple">แอปเปิล (Apple)</option>
+        <option value="banana">กล้วย (Banana)</option>
+        <option value="watermelon">แตงโม (Watermelon)</option>
+        <option value="orange">ส้ม (Orange)</option>
+        <option value="grape">องุ่น (Grape)</option>
+    </select>
+
+    <button id="btn_sound">🔊 ส่งเสียง</button>
+
+    <div id="output">🍓 พร้อมเรียนรู้ผลไม้ 🍍</div>
+
+    <img id="fruit_image" src="https://eatwellconcept.com/wp-content/uploads/2020/03/assorted-mixed-fruits_74190-6961.jpg" alt="fruit">
+</div>
+
+<script type="py" src="fruit.py"></script>
+</body>
+</html>
